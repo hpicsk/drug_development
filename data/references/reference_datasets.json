@@ -1,0 +1,30 @@
+{
+  "admet_models": {
+    "description": "Reference ADMET data for model validation",
+    "properties": [
+      "solubility",
+      "permeability",
+      "metabolism",
+      "toxicity"
+    ],
+    "data_sources": [
+      "ChEMBL",
+      "TDC",
+      "MoleculeNet"
+    ]
+  },
+  "cox_selectivity": {
+    "description": "Known COX-1/COX-2 selectivity data",
+    "compounds_count": 500,
+    "data_quality": "Curated from literature"
+  },
+  "clinical_endpoints": {
+    "description": "Clinical endpoint reference values",
+    "endpoints": [
+      "WOMAC",
+      "VAS_pain",
+      "HAQ",
+      "SF-36"
+    ]
+  }
+}

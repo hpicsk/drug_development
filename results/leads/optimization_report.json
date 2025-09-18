@@ -1,0 +1,33 @@
+{
+  "optimization_summary": {
+    "compounds_evaluated": 193,
+    "lead_candidates": 5,
+    "success_rate": 2.5906735751295336,
+    "cycles_completed": 2
+  },
+  "tcp_compliance": {
+    "potency_compliant": 109,
+    "selectivity_compliant": 48,
+    "admet_compliant": 192,
+    "fully_compliant": 5
+  },
+  "best_compound": {
+    "compound_id": "VS_000777_C1_04",
+    "cox2_ic50_nm": 1.7477790090750367,
+    "selectivity_ratio": 29428.093169755568,
+    "admet_score": 100.0,
+    "composite_score": 10584.892094518638,
+    "oral_bioavailability_%": 70.56621875812289,
+    "half_life_hours": 3.4490863496423962
+  },
+  "series_ranking": {
+    "Other": 981.6519906175862
+  },
+  "recommendations": [
+    "Advance VS_000777_C1_04 to preclinical development",
+    "Synthesize backup compounds from ['Other']",
+    "Validate ADMET predictions with experimental data",
+    "Conduct preliminary toxicology assessment",
+    "Develop analytical methods for lead compound"
+  ]
+}

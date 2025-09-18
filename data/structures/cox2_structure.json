@@ -1,0 +1,23 @@
+{
+  "pdb_id": "1CX2",
+  "resolution": "2.9 \u00c5",
+  "method": "X-ray crystallography",
+  "active_site_center": [
+    22.5,
+    11.5,
+    13.5
+  ],
+  "binding_site_volume": 450.2,
+  "key_residues": [
+    "ARG120",
+    "TYR355",
+    "SER530",
+    "VAL523",
+    "ILE523"
+  ],
+  "selectivity_pocket": {
+    "present": true,
+    "residue": "ILE523",
+    "volume": 75.3
+  }
+}

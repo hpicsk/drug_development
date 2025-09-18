@@ -1,0 +1,52 @@
+{
+  "indication": "Treatment of osteoarthritis pain and inflammation",
+  "mechanism_of_action": "Selective cyclooxygenase-2 (COX-2) inhibitor",
+  "clinical_program_summary": {
+    "phase_1": {
+      "subjects": 54,
+      "dose_range": "10-400 mg",
+      "mtd": "Not reached",
+      "recommended_dose": "100-200 mg BID"
+    },
+    "phase_2": {
+      "subjects": 240,
+      "primary_endpoint": "SPID-6 in dental pain",
+      "successful": true,
+      "optimal_dose": "200 mg"
+    },
+    "phase_3": {
+      "subjects": 600,
+      "primary_endpoint": "WOMAC pain in osteoarthritis",
+      "non_inferiority": true,
+      "gi_safety_advantage": true
+    }
+  },
+  "efficacy_summary": {
+    "primary_indication": "Osteoarthritis pain",
+    "evidence_quality": "High (Phase III non-inferiority)",
+    "clinical_significance": "Equivalent efficacy to standard NSAIDs",
+    "onset_of_action": "Within 30-60 minutes",
+    "duration": "8-12 hours"
+  },
+  "safety_profile": {
+    "total_safety_database": 774,
+    "serious_adverse_events": 2,
+    "deaths": 0,
+    "gi_advantage": "73% reduction in GI ulcers",
+    "contraindications": [
+      "Hypersensitivity to aspirin",
+      "Active GI bleeding"
+    ],
+    "warnings": [
+      "Cardiovascular risk (class effect)",
+      "GI risk (reduced vs non-selective NSAIDs)"
+    ]
+  },
+  "benefit_risk_conclusion": "Positive benefit-risk profile for osteoarthritis patients",
+  "recommended_labeling": {
+    "indication": "Relief of signs and symptoms of osteoarthritis",
+    "dosage": "100 mg twice daily with food",
+    "special_populations": "Dose adjustment in elderly (\u226575 years)",
+    "black_box_warning": false
+  }
+}

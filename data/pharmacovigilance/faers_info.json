@@ -1,0 +1,20 @@
+{
+  "data_source": "FDA Adverse Event Reporting System (FAERS)",
+  "quarters_available": [
+    "2023Q1",
+    "2023Q2",
+    "2023Q3",
+    "2023Q4"
+  ],
+  "file_types": [
+    "DEMO",
+    "DRUG",
+    "REAC",
+    "OUTC",
+    "RPSR",
+    "THER",
+    "INDI"
+  ],
+  "download_url": "https://fis.fda.gov/extensions/FPD-QDE-FAERS/FPD-QDE-FAERS.html",
+  "data_format": "ASCII pipe-delimited files"
+}

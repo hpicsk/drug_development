@@ -1,0 +1,80 @@
+{
+  "atc_classifications": [],
+  "availability_type": -1,
+  "biotherapeutic": null,
+  "black_box_warning": 0,
+  "chebi_par_id": 73364,
+  "chemical_probe": 0,
+  "chirality": -1,
+  "cross_references": [],
+  "dosed_ingredient": false,
+  "first_approval": null,
+  "first_in_class": -1,
+  "helm_notation": null,
+  "indication_class": null,
+  "inorganic_flag": -1,
+  "max_phase": null,
+  "molecule_chembl_id": "CHEMBL56",
+  "molecule_hierarchy": {
+    "active_chembl_id": "CHEMBL56",
+    "molecule_chembl_id": "CHEMBL56",
+    "parent_chembl_id": "CHEMBL56"
+  },
+  "molecule_properties": {
+    "alogp": "3.37",
+    "aromatic_rings": 1,
+    "cx_logd": "1.47",
+    "cx_logp": "3.54",
+    "cx_most_apka": "9.82",
+    "cx_most_bpka": "10.72",
+    "full_molformula": "C16H25NO",
+    "full_mwt": "247.38",
+    "hba": 2,
+    "hba_lipinski": 2,
+    "hbd": 1,
+    "hbd_lipinski": 1,
+    "heavy_atoms": 18,
+    "molecular_species": "BASE",
+    "mw_freebase": "247.38",
+    "mw_monoisotopic": "247.1936",
+    "np_likeness_score": "-0.31",
+    "num_lipinski_ro5_violations": 0,
+    "num_ro5_violations": 0,
+    "psa": "23.47",
+    "qed_weighted": "0.86",
+    "ro3_pass": "N",
+    "rtb": 5
+  },
+  "molecule_structures": {
+    "canonical_smiles": "CCCN(CCC)C1CCc2cccc(O)c2C1",
+    "molfile": "\n     RDKit          2D\n\n 18 19  0  0  0  0  0  0  0  0999 V2000\n   11.3385   -0.3083    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   11.3385   -1.1334    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   12.0506   -1.5418    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   12.0506    0.1083    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   12.7627   -0.3083    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   12.7611   -1.1316    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   13.4721   -1.5428    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   14.1852   -1.1319    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   14.1828   -0.3055    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   13.4712    0.1019    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   10.6228    0.1021    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0\n   10.6204    0.9272    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    9.9046    1.3376    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    9.9022    2.1627    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    9.9095   -0.3125    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    9.1937    0.0979    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    8.4804   -0.3167    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n   13.4692    0.9270    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n  8  9  1  0\n  5  4  1  0\n  9 10  2  0\n 10  5  1  0\n  1 11  1  0\n  1  2  1  0\n 11 12  1  0\n  5  6  2  0\n 12 13  1  0\n  1  4  1  0\n 13 14  1  0\n  6  7  1  0\n 11 15  1  0\n  2  3  1  0\n 15 16  1  0\n  7  8  2  0\n 16 17  1  0\n  3  6  1  0\n 10 18  1  0\nM  END\n> <chembl_id>\nCHEMBL56\n\n> <chembl_pref_name>\n8-OH-DPAT",
+    "standard_inchi": "InChI=1S/C16H25NO/c1-3-10-17(11-4-2)14-9-8-13-6-5-7-16(18)15(13)12-14/h5-7,14,18H,3-4,8-12H2,1-2H3",
+    "standard_inchi_key": "ASXGJMSKWNBENU-UHFFFAOYSA-N"
+  },
+  "molecule_synonyms": [
+    {
+      "molecule_synonym": "8-Hydroxy-2-(di-n-propylamino)tetralin",
+      "syn_type": "IUPAC"
+    },
+    {
+      "molecule_synonym": "8-OH-DPAT",
+      "syn_type": "COMMON_NAME"
+    }
+  ],
+  "molecule_type": "Small molecule",
+  "natural_product": 1,
+  "oral": false,
+  "orphan": -1,
+  "parenteral": false,
+  "polymer_flag": 0,
+  "pref_name": "8-OH-DPAT",
+  "prodrug": -1,
+  "structure_type": "MOL",
+  "therapeutic_flag": false,
+  "topical": false,
+  "usan_stem": null,
+  "usan_stem_definition": null,
+  "usan_substem": null,
+  "usan_year": null,
+  "withdrawn_flag": false
+}

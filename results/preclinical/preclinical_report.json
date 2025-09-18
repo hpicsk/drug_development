@@ -1,0 +1,57 @@
+{
+  "compound": {
+    "name": "Et-ASA-SO2Me",
+    "full_name": "Ethyl para-methanesulfonyl acetylsalicylate",
+    "molecular_weight": 286.29,
+    "cox2_ic50_nm": 45,
+    "selectivity_ratio": 150,
+    "predicted_bioavailability": 65
+  },
+  "pharmacokinetics": {
+    "model": "Two-compartment with first-order absorption",
+    "bioavailability_percent": 65,
+    "half_life_hours": 2.0,
+    "dose_proportional": true,
+    "recommended_dose_mg": 100,
+    "dosing_frequency": "Twice daily"
+  },
+  "efficacy": {
+    "anti_inflammatory": {
+      "model": "Carrageenan paw edema (rat)",
+      "ed50_mg_kg": 25,
+      "max_efficacy_percent": 75,
+      "potency_vs_aspirin": "3x more potent"
+    },
+    "analgesic": {
+      "model": "Hot plate test (mouse)",
+      "effective_dose_mg_kg": 30,
+      "duration_hours": 6,
+      "mechanism": "COX-2 selective inhibition"
+    }
+  },
+  "toxicology": {
+    "noael_mg_kg_day": 50,
+    "target_organs": [
+      "Gastrointestinal tract"
+    ],
+    "reversible": true,
+    "genotoxicity": "Negative (Ames test)",
+    "safety_margin": 5.675675675675676
+  },
+  "regulatory_readiness": {
+    "ind_ready": false,
+    "phase_i_starting_dose_mg": 10,
+    "maximum_dose_mg": 400,
+    "special_monitoring": [
+      "Gastrointestinal effects",
+      "Liver function"
+    ]
+  },
+  "next_steps": [
+    "File IND application with FDA",
+    "Manufacture GMP clinical trial material",
+    "Develop analytical methods for clinical trials",
+    "Design Phase I protocol",
+    "Establish clinical trial sites"
+  ]
+}

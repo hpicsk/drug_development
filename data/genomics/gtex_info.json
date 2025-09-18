@@ -1,0 +1,18 @@
+{
+  "description": "GTEx v8 RNA-seq data",
+  "genes_of_interest": [
+    "PTGS1",
+    "PTGS2",
+    "IL1B",
+    "TNF",
+    "IL6"
+  ],
+  "tissues": [
+    "whole_blood",
+    "stomach",
+    "small_intestine",
+    "liver"
+  ],
+  "data_type": "TPM_values",
+  "access_note": "Requires dbGaP approval for full dataset"
+}

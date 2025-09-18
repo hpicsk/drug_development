@@ -1,0 +1,15 @@
+{
+  "genes_of_interest": [
+    "PTGS1",
+    "PTGS2",
+    "IL1B",
+    "TNF",
+    "IL6"
+  ],
+  "protein_targets": [
+    "COX-1",
+    "COX-2"
+  ],
+  "pathway": "Arachidonic acid metabolism",
+  "indication": "Osteoarthritis pain and inflammation"
+}

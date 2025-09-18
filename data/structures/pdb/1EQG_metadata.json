@@ -1,0 +1,1354 @@
+{
+  "audit_author": [
+    {
+      "name": "Loll, P.J.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Selinsky, B.S.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "name": "Gupta, K.",
+      "pdbx_ordinal": 3
+    },
+    {
+      "name": "Sharkey, C.T.",
+      "pdbx_ordinal": 4
+    }
+  ],
+  "cell": {
+    "angle_alpha": 90.0,
+    "angle_beta": 90.0,
+    "angle_gamma": 90.0,
+    "length_a": 98.65,
+    "length_b": 204.99,
+    "length_c": 221.96,
+    "zpdb": 16
+  },
+  "citation": [
+    {
+      "country": "US",
+      "id": "primary",
+      "journal_abbrev": "Biochemistry",
+      "journal_id_astm": "BICHAW",
+      "journal_id_csd": "0033",
+      "journal_id_issn": "0006-2960",
+      "journal_volume": "40",
+      "page_first": "5172",
+      "page_last": "5180",
+      "pdbx_database_id_doi": "10.1021/bi010045s",
+      "pdbx_database_id_pub_med": 11318639,
+      "rcsb_authors": [
+        "Selinsky, B.S.",
+        "Gupta, K.",
+        "Sharkey, C.T.",
+        "Loll, P.J."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Biochemistry",
+      "title": "Structural analysis of NSAID binding by prostaglandin H2 synthase: time-dependent and time-independent inhibitors elicit identical enzyme conformations.",
+      "year": 2001
+    }
+  ],
+  "database2": [
+    {
+      "database_code": "1EQG",
+      "database_id": "PDB",
+      "pdbx_doi": "10.2210/pdb1eqg/pdb",
+      "pdbx_database_accession": "pdb_00001eqg"
+    },
+    {
+      "database_code": "RCSB010819",
+      "database_id": "RCSB"
+    },
+    {
+      "database_code": "D_1000010819",
+      "database_id": "WWPDB"
+    }
+  ],
+  "diffrn": [
+    {
+      "ambient_temp": 120.0,
+      "crystal_id": "1",
+      "id": "1"
+    }
+  ],
+  "diffrn_detector": [
+    {
+      "detector": "IMAGE PLATE",
+      "diffrn_id": "1",
+      "pdbx_collection_date": "1999-08-28T00:00:00+0000",
+      "type": "MARRESEARCH"
+    }
+  ],
+  "diffrn_radiation": [
+    {
+      "diffrn_id": "1",
+      "pdbx_diffrn_protocol": "SINGLE WAVELENGTH",
+      "pdbx_monochromatic_or_laue_ml": "M",
+      "pdbx_scattering_type": "x-ray",
+      "wavelength_id": "1"
+    }
+  ],
+  "diffrn_source": [
+    {
+      "diffrn_id": "1",
+      "pdbx_synchrotron_beamline": "X12C",
+      "pdbx_synchrotron_site": "NSLS",
+      "source": "SYNCHROTRON",
+      "type": "NSLS BEAMLINE X12C"
+    }
+  ],
+  "entry": {
+    "id": "1EQG"
+  },
+  "exptl": [
+    {
+      "crystals_number": 1,
+      "method": "X-RAY DIFFRACTION"
+    }
+  ],
+  "exptl_crystal": [
+    {
+      "density_matthews": 4.21,
+      "density_percent_sol": 70.78,
+      "id": "1"
+    }
+  ],
+  "exptl_crystal_grow": [
+    {
+      "crystal_id": "1",
+      "method": "VAPOR DIFFUSION, HANGING DROP",
+      "p_h": 6.7,
+      "pdbx_details": "PEG-4000, sodium chloride, beta-octyl glucoside, potassium phosphate (dibasic), pH 6.7, VAPOR DIFFUSION, HANGING DROP,\ntemperature 4.0K",
+      "temp": 277.0
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "exptl_crystal_grow",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_unobs_or_zero_occ_atoms",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "exptl_crystal_grow",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "chem_comp",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "entity",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "pdbx_chem_comp_identifier",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "pdbx_entity_nonpoly",
+      "data_content_type": "Structure model",
+      "ordinal": 7,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "struct_conn",
+      "data_content_type": "Structure model",
+      "ordinal": 8,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "struct_site",
+      "data_content_type": "Structure model",
+      "ordinal": 9,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "struct_site_gen",
+      "data_content_type": "Structure model",
+      "ordinal": 10,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "chem_comp",
+      "data_content_type": "Structure model",
+      "ordinal": 11,
+      "revision_ordinal": 7
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 12,
+      "revision_ordinal": 7
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 13,
+      "revision_ordinal": 7
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 14,
+      "revision_ordinal": 7
+    },
+    {
+      "category": "entity",
+      "data_content_type": "Structure model",
+      "ordinal": 15,
+      "revision_ordinal": 7
+    },
+    {
+      "category": "pdbx_entity_src_syn",
+      "data_content_type": "Structure model",
+      "ordinal": 16,
+      "revision_ordinal": 7
+    },
+    {
+      "category": "pdbx_entry_details",
+      "data_content_type": "Structure model",
+      "ordinal": 17,
+      "revision_ordinal": 8
+    },
+    {
+      "category": "pdbx_modification_feature",
+      "data_content_type": "Structure model",
+      "ordinal": 18,
+      "revision_ordinal": 8
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    },
+    {
+      "data_content_type": "Structure model",
+      "description": "Carbohydrate remediation",
+      "ordinal": 2,
+      "provider": "repository",
+      "revision_ordinal": 6,
+      "type": "Remediation"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Non-polymer description",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Advisory",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Experimental preparation",
+      "ordinal": 5,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Experimental preparation",
+      "ordinal": 6,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 7,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 8,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Structure summary",
+      "ordinal": 9,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 10,
+      "revision_ordinal": 7
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 11,
+      "revision_ordinal": 7
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Source and taxonomy",
+      "ordinal": 12,
+      "revision_ordinal": 7
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Structure summary",
+      "ordinal": 13,
+      "revision_ordinal": 7
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Structure summary",
+      "ordinal": 14,
+      "revision_ordinal": 8
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2001-04-11T00:00:00+0000"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2008-04-27T00:00:00+0000"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2011-07-13T00:00:00+0000"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2018-01-31T00:00:00+0000"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 4,
+      "ordinal": 5,
+      "revision_date": "2018-02-28T00:00:00+0000"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 5,
+      "ordinal": 6,
+      "revision_date": "2020-07-29T00:00:00+0000"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 6,
+      "ordinal": 7,
+      "revision_date": "2024-03-13T00:00:00+0000"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 7,
+      "ordinal": 8,
+      "revision_date": "2024-10-30T00:00:00+0000"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_exptl_crystal_grow.pdbx_details",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_unobs_or_zero_occ_atoms.label_asym_id",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_exptl_crystal_grow.temp",
+      "ordinal": 3,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_chem_comp.mon_nstd_flag",
+      "ordinal": 4,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_chem_comp.name",
+      "ordinal": 5,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_chem_comp.type",
+      "ordinal": 6,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_entity.pdbx_description",
+      "ordinal": 7,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_entity_nonpoly.name",
+      "ordinal": 8,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_auth_comp_id",
+      "ordinal": 9,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_auth_seq_id",
+      "ordinal": 10,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_asym_id",
+      "ordinal": 11,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_atom_id",
+      "ordinal": 12,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_comp_id",
+      "ordinal": 13,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_seq_id",
+      "ordinal": 14,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_auth_comp_id",
+      "ordinal": 15,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_auth_seq_id",
+      "ordinal": 16,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_label_asym_id",
+      "ordinal": 17,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_label_atom_id",
+      "ordinal": 18,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_label_comp_id",
+      "ordinal": 19,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_label_seq_id",
+      "ordinal": 20,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_chem_comp.pdbx_synonyms",
+      "ordinal": 21,
+      "revision_ordinal": 7
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 22,
+      "revision_ordinal": 7
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 23,
+      "revision_ordinal": 7
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_entity.details",
+      "ordinal": 24,
+      "revision_ordinal": 7
+    }
+  ],
+  "pdbx_database_related": [
+    {
+      "content_type": "unspecified",
+      "db_id": "1EQH",
+      "db_name": "PDB",
+      "details": "The 2.7 Angstrom Model of Ovine COX-1 complexed with Flurbiprofen"
+    }
+  ],
+  "pdbx_database_status": {
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2000-04-04T00:00:00+0000",
+    "status_code": "REL",
+    "status_code_sf": "REL"
+  },
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,xtriage,eds,mogul,buster-report,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "Y",
+    "report_creation_date": "2024-03-04T06:53:00+0000"
+  },
+  "pdbx_vrpt_summary_diffraction": [
+    {
+      "babinet_b": 119.802,
+      "babinet_k": 0.226,
+      "dcc_r": 0.21,
+      "eds_r": 0.22,
+      "fo_fc_correlation": 0.905,
+      "padilla_yeates_l2_mean": 0.314,
+      "padilla_yeates_lmean": 0.483,
+      "wilson_baniso": "[28.085,25.196,25.535,0.000,0.000,0.000]",
+      "wilson_bestimate": 26.266,
+      "acentric_outliers": 1,
+      "bulk_solvent_b": 36.97,
+      "bulk_solvent_k": 0.355,
+      "centric_outliers": 2,
+      "data_anisotropy": 0.11,
+      "data_completeness": 90.9,
+      "exp_method": "x-ray",
+      "num_miller_indices": 65340,
+      "number_reflns_rfree": 5107,
+      "percent_rsrzoutliers": 0.73,
+      "percent_free_reflections": 7.82,
+      "trans_ncsdetails": "The largest off-origin peak in the Patterson function is 3.86% of the height of the origin peak. No significant pseudotranslation is detected.",
+      "bfactor_type": "FULL",
+      "dccrfree": 0.24,
+      "edsres_high": 2.61,
+      "edsres_low": 44.55,
+      "iover_sigma": "6.12(2.61A)"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_rmsz": 0.62,
+      "bonds_rmsz": 0.38,
+      "clashscore": 14.33,
+      "num_hreduce": 9080,
+      "num_angles_rmsz": 12528,
+      "num_bonds_rmsz": 9230,
+      "percent_ramachandran_outliers": 0.36,
+      "percent_rotamer_outliers": 7.3
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2000-04-04T00:00:00+0000",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2001-04-11T00:00:00+0000",
+    "major_revision": 1,
+    "minor_revision": 7,
+    "revision_date": "2024-10-30T00:00:00+0000",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "entry_id": "1EQG",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "pubmed_id": 11318639,
+    "rcsb_id": "1EQG"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 2,
+    "deposited_atom_count": 9521,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 1102,
+    "deposited_nonpolymer_entity_instance_count": 17,
+    "deposited_polymer_entity_instance_count": 2,
+    "deposited_polymer_monomer_count": 1160,
+    "deposited_solvent_atom_count": 251,
+    "deposited_unmodeled_polymer_monomer_count": 58,
+    "disulfide_bond_count": 10,
+    "entity_count": 6,
+    "experimental_method": "X-ray",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 2,
+    "molecular_weight": 137.93,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_bound_components": [
+      "HEM"
+    ],
+    "nonpolymer_entity_count": 4,
+    "nonpolymer_molecular_weight_maximum": 0.62,
+    "nonpolymer_molecular_weight_minimum": 0.21,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_dna": 0,
+    "polymer_entity_count_rna": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 66.6,
+    "polymer_molecular_weight_minimum": 66.6,
+    "polymer_monomer_count_maximum": 580,
+    "polymer_monomer_count_minimum": 580,
+    "resolution_combined": [
+      2.61
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "CNS",
+      "DENZO",
+      "SCALEPACK"
+    ],
+    "solvent_entity_count": 1,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10,
+    "diffrn_resolution_high": {
+      "provenance_source": "Depositor assigned",
+      "value": 2.61
+    }
+  },
+  "rcsb_primary_citation": {
+    "country": "US",
+    "id": "primary",
+    "journal_abbrev": "Biochemistry",
+    "journal_id_astm": "BICHAW",
+    "journal_id_csd": "0033",
+    "journal_id_issn": "0006-2960",
+    "journal_volume": "40",
+    "page_first": "5172",
+    "page_last": "5180",
+    "pdbx_database_id_doi": "10.1021/bi010045s",
+    "pdbx_database_id_pub_med": 11318639,
+    "rcsb_orcididentifiers": [
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Selinsky, B.S.",
+      "Gupta, K.",
+      "Sharkey, C.T.",
+      "Loll, P.J."
+    ],
+    "rcsb_journal_abbrev": "Biochemistry",
+    "title": "Structural analysis of NSAID binding by prostaglandin H2 synthase: time-dependent and time-independent inhibitors elicit identical enzyme conformations.",
+    "year": 2001
+  },
+  "refine": [
+    {
+      "aniso_b11": -3.82,
+      "aniso_b12": 0.0,
+      "aniso_b13": 0.0,
+      "aniso_b22": 3.93,
+      "aniso_b23": 0.0,
+      "aniso_b33": -0.11,
+      "ls_rfactor_rfree": 0.25,
+      "ls_rfactor_rfree_error": 0.003,
+      "ls_rfactor_rwork": 0.223,
+      "ls_rfactor_all": 0.223,
+      "ls_rfactor_obs": 0.223,
+      "ls_dres_high": 2.61,
+      "ls_dres_low": 36.87,
+      "ls_number_reflns_rfree": 5106,
+      "ls_number_reflns_all": 69417,
+      "ls_number_reflns_obs": 62416,
+      "ls_percent_reflns_rfree": 8.2,
+      "ls_percent_reflns_obs": 90.9,
+      "pdbx_rfree_selection_details": "RANDOM",
+      "pdbx_data_cutoff_high_abs_f": 242487.02,
+      "pdbx_data_cutoff_low_abs_f": 0.0,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_isotropic_thermal_model": "RESTRAINED",
+      "pdbx_ls_cross_valid_method": "THROUGHOUT",
+      "pdbx_ls_sigma_f": 0.0,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "solvent_model_details": "FLAT MODEL",
+      "solvent_model_param_bsol": 20.99,
+      "solvent_model_param_ksol": 0.34,
+      "biso_mean": 24.7
+    }
+  ],
+  "refine_analyze": [
+    {
+      "luzzati_coordinate_error_free": 0.36,
+      "luzzati_coordinate_error_obs": 0.32,
+      "luzzati_dres_low_obs": 5.0,
+      "luzzati_sigma_afree": 0.33,
+      "luzzati_sigma_aobs": 0.29,
+      "pdbx_refine_id": "X-RAY DIFFRACTION"
+    }
+  ],
+  "refine_hist": [
+    {
+      "cycle_id": "LAST",
+      "d_res_high": 2.61,
+      "d_res_low": 36.87,
+      "number_atoms_solvent": 251,
+      "number_atoms_total": 9521,
+      "pdbx_number_atoms_ligand": 316,
+      "pdbx_number_atoms_nucleic_acid": 0,
+      "pdbx_number_atoms_protein": 8954,
+      "pdbx_refine_id": "X-RAY DIFFRACTION"
+    }
+  ],
+  "refine_ls_restr": [
+    {
+      "dev_ideal": 0.007,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "c_bond_d"
+    },
+    {
+      "dev_ideal": 1.3,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "c_angle_deg"
+    },
+    {
+      "dev_ideal": 21.9,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "c_dihedral_angle_d"
+    },
+    {
+      "dev_ideal": 0.84,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "c_improper_angle_d"
+    },
+    {
+      "dev_ideal": 0.93,
+      "dev_ideal_target": 1.5,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "c_mcbond_it"
+    },
+    {
+      "dev_ideal": 1.55,
+      "dev_ideal_target": 2.0,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "c_mcangle_it"
+    },
+    {
+      "dev_ideal": 1.55,
+      "dev_ideal_target": 2.0,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "c_scbond_it"
+    },
+    {
+      "dev_ideal": 2.29,
+      "dev_ideal_target": 2.5,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "c_scangle_it"
+    }
+  ],
+  "reflns": [
+    {
+      "d_resolution_high": 2.61,
+      "d_resolution_low": 36.87,
+      "number_all": 69417,
+      "number_obs": 62423,
+      "observed_criterion_sigma_f": 0.0,
+      "pdbx_rmerge_iobs": 0.052,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_net_iover_sigma_i": 15.9,
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 4.66,
+      "percent_possible_obs": 90.8,
+      "biso_wilson_estimate": 22.2
+    }
+  ],
+  "reflns_shell": [
+    {
+      "rmerge_iobs": 0.187,
+      "d_res_high": 2.6,
+      "d_res_low": 2.76,
+      "number_unique_all": 8404,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ordinal": 1,
+      "percent_possible_all": 80.2
+    }
+  ],
+  "software": [
+    {
+      "classification": "data reduction",
+      "name": "DENZO",
+      "pdbx_ordinal": 1
+    },
+    {
+      "classification": "data scaling",
+      "name": "SCALEPACK",
+      "pdbx_ordinal": 2
+    },
+    {
+      "classification": "refinement",
+      "name": "CNS",
+      "pdbx_ordinal": 3
+    },
+    {
+      "classification": "phasing",
+      "name": "CNS",
+      "pdbx_ordinal": 4
+    }
+  ],
+  "struct": {
+    "title": "THE 2.6 ANGSTROM MODEL OF OVINE COX-1 COMPLEXED WITH IBUPROFEN"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "OXIDOREDUCTASE",
+    "text": "EGF DOMAIN, NSAID Binding, Ibuprofen, Membrane-binding Domain, Cyclooxygenase, Peroxidase, Oxidoreductase, Dioxygenase"
+  },
+  "symmetry": {
+    "int_tables_number": 23,
+    "space_group_name_hm": "I 2 2 2"
+  },
+  "rcsb_id": "1EQG",
+  "rcsb_binding_affinity": [
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 72800.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "Ki",
+      "value": 7600.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "Ki",
+      "value": 9000.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 1860.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 1480.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 2000.0,
+      "unit": "nM",
+      "reference_sequence_identity": 85,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "Ki",
+      "value": 48.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 1420.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 290.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 1060.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "Ki",
+      "value": 5900.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "Ki",
+      "value": 4800.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 2900.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 2260.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 2190.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 4120.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 4000.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 3350.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 3200.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 13000.0,
+      "unit": "nM",
+      "reference_sequence_identity": 98,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 18000.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 4500.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 70100.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 4960.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 5000.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 7600.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 18000.0,
+      "unit": "nM",
+      "reference_sequence_identity": 98,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 13000.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 6300.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 6900.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 11100.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 12000.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 34000.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 9000.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 10100.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 99.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 16150.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 25000.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 10000.0,
+      "unit": "nM",
+      "symbol": ">",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 14400.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 2900.0,
+      "unit": "nM",
+      "reference_sequence_identity": 98,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 3000.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 20000.0,
+      "unit": "nM",
+      "symbol": ">",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 26000.0,
+      "unit": "nM",
+      "reference_sequence_identity": 99,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 2600.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 2704.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 6900.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 7600.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 6300.0,
+      "unit": "nM",
+      "reference_sequence_identity": 92,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    },
+    {
+      "comp_id": "IBP",
+      "type": "IC50",
+      "value": 600.0,
+      "unit": "nM",
+      "reference_sequence_identity": 85,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1EQG"
+    }
+  ]
+}

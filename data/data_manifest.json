@@ -1,0 +1,265 @@
+{
+  "creation_date": "2025-09-16T14:08:03.395168",
+  "base_directory": "/home/st/drug_development/data",
+  "data_categories": {
+    "root": {
+      "file_count": 0,
+      "total_size_mb": 0,
+      "file_types": []
+    },
+    "structures": {
+      "file_count": 15,
+      "total_size_mb": 26.07,
+      "file_types": [
+        ".pdb",
+        ".cif",
+        ".json"
+      ]
+    },
+    "processed": {
+      "file_count": 0,
+      "total_size_mb": 0,
+      "file_types": []
+    },
+    "compounds": {
+      "file_count": 10,
+      "total_size_mb": 0.9,
+      "file_types": [
+        ".csv",
+        ".json"
+      ]
+    },
+    "clinical": {
+      "file_count": 2,
+      "total_size_mb": 0.0,
+      "file_types": [
+        ".csv",
+        ".json"
+      ]
+    },
+    "pharmacovigilance": {
+      "file_count": 2,
+      "total_size_mb": 0.0,
+      "file_types": [
+        ".csv",
+        ".json"
+      ]
+    },
+    "genomics": {
+      "file_count": 2,
+      "total_size_mb": 0.04,
+      "file_types": [
+        ".csv",
+        ".json"
+      ]
+    },
+    "references": {
+      "file_count": 2,
+      "total_size_mb": 0.13,
+      "file_types": [
+        ".csv",
+        ".json"
+      ]
+    }
+  },
+  "file_inventory": [
+    {
+      "file_path": "structures/pdb/5IKT.pdb",
+      "size_mb": 1.52,
+      "category": "structures",
+      "file_type": ".pdb"
+    },
+    {
+      "file_path": "structures/pdb/6Y3C.pdb",
+      "size_mb": 0.77,
+      "category": "structures",
+      "file_type": ".pdb"
+    },
+    {
+      "file_path": "structures/pdb/1EQG-sf.cif",
+      "size_mb": 2.59,
+      "category": "structures",
+      "file_type": ".cif"
+    },
+    {
+      "file_path": "structures/pdb/3NTG_metadata.json",
+      "size_mb": 0.03,
+      "category": "structures",
+      "file_type": ".json"
+    },
+    {
+      "file_path": "structures/pdb/1CX2.pdb",
+      "size_mb": 1.85,
+      "category": "structures",
+      "file_type": ".pdb"
+    },
+    {
+      "file_path": "structures/pdb/6Y3C-sf.cif",
+      "size_mb": 0.95,
+      "category": "structures",
+      "file_type": ".cif"
+    },
+    {
+      "file_path": "structures/pdb/5IKT_metadata.json",
+      "size_mb": 0.03,
+      "category": "structures",
+      "file_type": ".json"
+    },
+    {
+      "file_path": "structures/pdb/6Y3C_metadata.json",
+      "size_mb": 0.03,
+      "category": "structures",
+      "file_type": ".json"
+    },
+    {
+      "file_path": "structures/pdb/1EQG.pdb",
+      "size_mb": 0.81,
+      "category": "structures",
+      "file_type": ".pdb"
+    },
+    {
+      "file_path": "structures/pdb/1CX2-sf.cif",
+      "size_mb": 1.4,
+      "category": "structures",
+      "file_type": ".cif"
+    },
+    {
+      "file_path": "structures/pdb/1CX2_metadata.json",
+      "size_mb": 0.02,
+      "category": "structures",
+      "file_type": ".json"
+    },
+    {
+      "file_path": "structures/pdb/5IKT-sf.cif",
+      "size_mb": 3.47,
+      "category": "structures",
+      "file_type": ".cif"
+    },
+    {
+      "file_path": "structures/pdb/1EQG_metadata.json",
+      "size_mb": 0.04,
+      "category": "structures",
+      "file_type": ".json"
+    },
+    {
+      "file_path": "structures/pdb/3NTG.pdb",
+      "size_mb": 3.0,
+      "category": "structures",
+      "file_type": ".pdb"
+    },
+    {
+      "file_path": "structures/pdb/3NTG-sf.cif",
+      "size_mb": 9.57,
+      "category": "structures",
+      "file_type": ".cif"
+    },
+    {
+      "file_path": "compounds/chembl/CHEMBL154_naproxen.json",
+      "size_mb": 0.01,
+      "category": "compounds",
+      "file_type": ".json"
+    },
+    {
+      "file_path": "compounds/chembl/CHEMBL230_bioactivity.csv",
+      "size_mb": 0.41,
+      "category": "compounds",
+      "file_type": ".csv"
+    },
+    {
+      "file_path": "compounds/chembl/CHEMBL118_celecoxib.json",
+      "size_mb": 0.01,
+      "category": "compounds",
+      "file_type": ".json"
+    },
+    {
+      "file_path": "compounds/chembl/CHEMBL221_target_info.json",
+      "size_mb": 0.01,
+      "category": "compounds",
+      "file_type": ".json"
+    },
+    {
+      "file_path": "compounds/chembl/CHEMBL1294_rofecoxib.json",
+      "size_mb": 0.01,
+      "category": "compounds",
+      "file_type": ".json"
+    },
+    {
+      "file_path": "compounds/chembl/CHEMBL521_ibuprofen.json",
+      "size_mb": 0.02,
+      "category": "compounds",
+      "file_type": ".json"
+    },
+    {
+      "file_path": "compounds/chembl/CHEMBL221_bioactivity.csv",
+      "size_mb": 0.42,
+      "category": "compounds",
+      "file_type": ".csv"
+    },
+    {
+      "file_path": "compounds/chembl/CHEMBL230_target_info.json",
+      "size_mb": 0.02,
+      "category": "compounds",
+      "file_type": ".json"
+    },
+    {
+      "file_path": "compounds/chembl/CHEMBL25_aspirin.json",
+      "size_mb": 0.01,
+      "category": "compounds",
+      "file_type": ".json"
+    },
+    {
+      "file_path": "compounds/libraries/screening_library.csv",
+      "size_mb": 0.0,
+      "category": "compounds",
+      "file_type": ".csv"
+    },
+    {
+      "file_path": "clinical/cox_inhibitor_trials.csv",
+      "size_mb": 0.0,
+      "category": "clinical",
+      "file_type": ".csv"
+    },
+    {
+      "file_path": "clinical/fda_labels.json",
+      "size_mb": 0.0,
+      "category": "clinical",
+      "file_type": ".json"
+    },
+    {
+      "file_path": "pharmacovigilance/faers_info.json",
+      "size_mb": 0.0,
+      "category": "pharmacovigilance",
+      "file_type": ".json"
+    },
+    {
+      "file_path": "pharmacovigilance/sample_faers_data.csv",
+      "size_mb": 0.0,
+      "category": "pharmacovigilance",
+      "file_type": ".csv"
+    },
+    {
+      "file_path": "genomics/sample_expression_data.csv",
+      "size_mb": 0.04,
+      "category": "genomics",
+      "file_type": ".csv"
+    },
+    {
+      "file_path": "genomics/gtex_info.json",
+      "size_mb": 0.0,
+      "category": "genomics",
+      "file_type": ".json"
+    },
+    {
+      "file_path": "references/reference_datasets.json",
+      "size_mb": 0.0,
+      "category": "references",
+      "file_type": ".json"
+    },
+    {
+      "file_path": "references/admet_reference_data.csv",
+      "size_mb": 0.13,
+      "category": "references",
+      "file_type": ".csv"
+    }
+  ]
+}

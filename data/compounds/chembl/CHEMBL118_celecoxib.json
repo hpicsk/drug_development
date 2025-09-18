@@ -1,0 +1,97 @@
+{
+  "atc_classifications": [
+    {
+      "level1": "M",
+      "level1_description": "MUSCULO-SKELETAL SYSTEM",
+      "level2": "M01",
+      "level2_description": "ANTIINFLAMMATORY AND ANTIRHEUMATIC PRODUCTS",
+      "level3": "M01A",
+      "level3_description": "Antiinflammatory and antirheumatic products, non-steroids",
+      "level4": "M01AH",
+      "level4_description": "Coxibs",
+      "level5": "M01AH01",
+      "level5_description": "celecoxib"
+    }
+  ],
+  "availability_type": 1,
+  "biotherapeutic": null,
+  "black_box_warning": 1,
+  "chebi_par_id": 41423,
+  "chemical_probe": 0,
+  "chirality": 0,
+  "cross_references": [],
+  "dosed_ingredient": true,
+  "first_approval": 1998,
+  "first_in_class": 1,
+  "helm_notation": null,
+  "indication_class": "Anti-Inflammatory",
+  "inorganic_flag": 0,
+  "max_phase": 4,
+  "molecule_chembl_id": "CHEMBL118",
+  "molecule_hierarchy": {
+    "active_chembl_id": "CHEMBL118",
+    "molecule_chembl_id": "CHEMBL118",
+    "parent_chembl_id": "CHEMBL118"
+  },
+  "molecule_properties": {
+    "alogp": "3.47",
+    "aromatic_rings": 3,
+    "cx_logd": "3.12",
+    "cx_logp": "3.47",
+    "cx_most_apka": "10.75",
+    "cx_most_bpka": null,
+    "full_molformula": "C17H14F3N3O2S",
+    "full_mwt": "381.38",
+    "hba": 5,
+    "hba_lipinski": 5,
+    "hbd": 1,
+    "hbd_lipinski": 1,
+    "heavy_atoms": 26,
+    "molecular_species": "NEUTRAL",
+    "mw_freebase": "381.38",
+    "mw_monoisotopic": "381.0759",
+    "np_likeness_score": "-1.12",
+    "num_lipinski_ro5_violations": 0,
+    "num_ro5_violations": 0,
+    "psa": "86.59",
+    "qed_weighted": "0.71",
+    "ro3_pass": "N",
+    "rtb": 4
+  },
+  "molecule_structures": {
+    "canonical_smiles": "CC1=CC=C(C=C1)C2=CC(=NN2C3=CC=C(C=C3)S(=O)(=O)N)C(F)(F)F",
+    "molfile": "\n     RDKit          2D\n\n 26 27  0  0  0  0  0  0  0  0999 V2000\n    4.5167   -1.2417    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.8042   -0.8292    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.0917   -1.2417    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.0917   -2.0667    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.8042   -2.4792    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    4.5167   -2.0667    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    5.2292   -0.8292    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    5.9417   -1.2417    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    6.6542   -0.8292    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    6.6542    0.0000    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0\n    5.9417    0.4125    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0\n    5.2292    0.0000    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    7.3667    0.4125    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    8.0792    0.0000    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    8.7917    0.4125    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    8.7917    1.2375    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    8.0792    1.6500    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    7.3667    1.2375    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    9.5042    0.0000    0.0000 S   0  0  0  0  0  0  0  0  0  0  0  0\n    9.5042   -0.8250    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n   10.3292    0.0000    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n    9.5042    0.8250    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0\n    7.3667   -1.2417    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    7.3667   -2.0667    0.0000 F   0  0  0  0  0  0  0  0  0  0  0  0\n    8.0792   -0.8292    0.0000 F   0  0  0  0  0  0  0  0  0  0  0  0\n    6.6542   -0.8292    0.0000 F   0  0  0  0  0  0  0  0  0  0  0  0\n  1  2  2  0\n  2  3  1  0\n  3  4  2  0\n  4  5  1  0\n  5  6  2  0\n  6  1  1  0\n  1  7  1  0\n  7  8  1  0\n  8  9  2  0\n  9 10  1  0\n 10 11  1  0\n 11 12  2  0\n 12  7  1  0\n 10 13  1  0\n 13 14  2  0\n 14 15  1  0\n 15 16  2  0\n 16 17  1  0\n 17 18  2  0\n 18 13  1  0\n 15 19  1  0\n 19 20  2  0\n 19 21  2  0\n 19 22  1  0\n  9 23  1  0\n 23 24  1  0\n 23 25  1  0\n 23 26  1  0\nM  END\n> <chembl_id>\nCHEMBL118\n\n> <chembl_pref_name>\nCELECOXIB",
+    "standard_inchi": "InChI=1S/C17H14F3N3O2S/c1-11-2-4-12(5-3-11)15-10-16(17(18,19)20)22-23(15)13-6-8-14(9-7-13)26(21,24)25/h2-10H,1H3,(H2,21,24,25)",
+    "standard_inchi_key": "RZEKVGVHFLEQIL-UHFFFAOYSA-N"
+  },
+  "molecule_synonyms": [
+    {
+      "molecule_synonym": "Celebrex",
+      "syn_type": "TRADE_NAME"
+    },
+    {
+      "molecule_synonym": "SC-58635",
+      "syn_type": "RESEARCH_CODE"
+    },
+    {
+      "molecule_synonym": "YM-177",
+      "syn_type": "RESEARCH_CODE"
+    }
+  ],
+  "molecule_type": "Small molecule",
+  "natural_product": 0,
+  "oral": true,
+  "orphan": 0,
+  "parenteral": false,
+  "polymer_flag": 0,
+  "pref_name": "CELECOXIB",
+  "prodrug": 0,
+  "structure_type": "MOL",
+  "therapeutic_flag": true,
+  "topical": false,
+  "usan_stem": "-coxib",
+  "usan_stem_definition": "cyclooxygenase-2 inhibitors",
+  "usan_substem": null,
+  "usan_year": 1997,
+  "withdrawn_flag": false
+}

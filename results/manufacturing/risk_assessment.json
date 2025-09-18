@@ -1,0 +1,62 @@
+{
+  "risk_factors": {
+    "api_purity_%": {
+      "impact": "High",
+      "detection": "Easy",
+      "occurrence": "Low",
+      "risk_score": 2
+    },
+    "dissolution_30min_%": {
+      "impact": "High",
+      "detection": "Easy",
+      "occurrence": "Medium",
+      "risk_score": 4
+    },
+    "tablet_weight_mg": {
+      "impact": "Medium",
+      "detection": "Easy",
+      "occurrence": "Low",
+      "risk_score": 2
+    },
+    "hardness_n": {
+      "impact": "Medium",
+      "detection": "Easy",
+      "occurrence": "Medium",
+      "risk_score": 3
+    },
+    "uniformity_rsd_%": {
+      "impact": "High",
+      "detection": "Medium",
+      "occurrence": "Medium",
+      "risk_score": 6
+    }
+  },
+  "actual_failures": {
+    "api_purity_%": 6.0,
+    "dissolution_30min_%": 2.0,
+    "tablet_weight_mg": 0.0,
+    "hardness_n": 2.0,
+    "uniformity_rsd_%": 0.0
+  },
+  "high_risk_attributes": [
+    "dissolution_30min_%",
+    "uniformity_rsd_%"
+  ],
+  "correlation_analysis": {
+    "dissolution_30min_%": {
+      "blending_time_min": -0.04579443378107261,
+      "compression_force_kn": -0.0013801936802831534,
+      "drying_temperature_c": -0.040923428728411704
+    },
+    "hardness_n": {
+      "blending_time_min": -0.11576713897258971,
+      "compression_force_kn": 0.33819120244571993,
+      "drying_temperature_c": 0.0008438380281493172
+    },
+    "tablet_weight_mg": {
+      "blending_time_min": -0.1802239316987089,
+      "compression_force_kn": 0.2747161429613125,
+      "drying_temperature_c": 0.18509290575926396
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "drug_information": {
+    "name": "Et-ASA-SO2Me",
+    "brand_name": "CoxiSafe",
+    "approval_date": "2024-01-15",
+    "indication": "Osteoarthritis pain and inflammation",
+    "daily_dose": "100 mg BID",
+    "patients_exposed": 150000
+  },
+  "surveillance_period": {
+    "start_date": "2024-01-15",
+    "end_date": "2024-12-31",
+    "duration_months": 11.5,
+    "patients_exposed": 150000
+  },
+  "safety_surveillance": {
+    "total_ae_reports": 5000,
+    "serious_ae_rate_%": 8.58,
+    "signals_detected": 9,
+    "new_signals": 4,
+    "regulatory_actions": 0,
+    "safety_profile": "Consistent with clinical trials"
+  },
+  "signal_detection": {
+    "methodology": [
+      "Proportional Reporting Ratio",
+      "Machine Learning",
+      "Temporal Analysis"
+    ],
+    "priority_signals": [
+      "abdominal_pain",
+      "fatigue",
+      "rash"
+    ],
+    "ml_model_performance": 0.9517072922497583,
+    "anomalies_detected": 500
+  },
+  "real_world_effectiveness": {
+    "effectiveness_vs_clinical_trial": 0.5451477508591153,
+    "mean_improvement_points": 11.993250518900535,
+    "healthcare_cost_reduction_%": 27.046491783400807,
+    "adherence_considerations": "Major factor in effectiveness"
+  },
+  "risk_benefit_assessment": {
+    "benefit_confirmed": true,
+    "safety_profile_acceptable": true,
+    "label_changes_required": false,
+    "continued_monitoring": true
+  },
+  "recommendations": [
+    "Continue routine pharmacovigilance activities",
+    "Monitor priority signals with enhanced surveillance",
+    "Develop adherence support programs",
+    "Conduct periodic benefit-risk assessment",
+    "Update prescribing information if warranted"
+  ]
+}

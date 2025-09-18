@@ -1,0 +1,63 @@
+{
+  "product_information": {
+    "product_name": "Et-ASA-SO2Me tablets, 100 mg",
+    "dosage_form": "Immediate-release tablets",
+    "batch_size": "100,000 tablets",
+    "manufacturing_site": "GMP-certified facility"
+  },
+  "process_performance": {
+    "batches_manufactured": 100,
+    "batch_yield_%": 91.0,
+    "average_process_capability_cpk": 0.830077726837781,
+    "oos_investigations": 9,
+    "process_validation_status": "Under validation"
+  },
+  "quality_attributes": {
+    "api_purity": {
+      "specification": "99.0-100.0%",
+      "average": 99.41090697634172,
+      "compliance_rate_%": 94.0
+    },
+    "dissolution": {
+      "specification": "\u226575% in 30 minutes",
+      "average": 89.41883256033334,
+      "compliance_rate_%": 98.0
+    },
+    "content_uniformity": {
+      "specification": "RSD \u22645.0%",
+      "average_rsd": 2.4505211741824895,
+      "compliance_rate_%": 100.0
+    }
+  },
+  "stability_profile": {
+    "shelf_life_years": NaN,
+    "storage_conditions": "25\u00b0C/60% RH",
+    "specification_compliance": {
+      "assay": "Pass (\u226595%)",
+      "impurities": "Pass (\u22642.0%)",
+      "dissolution": "Pass (\u226575%)"
+    },
+    "recommended_retest_period": "36 months"
+  },
+  "risk_assessment": {
+    "critical_quality_attributes": [
+      "dissolution_30min_%",
+      "uniformity_rsd_%"
+    ],
+    "mitigation_strategies": "Implemented",
+    "overall_risk_level": "Low to Medium"
+  },
+  "regulatory_compliance": {
+    "gmp_status": "Compliant",
+    "validation_status": "Complete",
+    "change_control": "Active",
+    "deviation_rate_%": 8.999999999999996
+  },
+  "recommendations": [
+    "Continue routine monitoring of critical quality attributes",
+    "Implement advanced process analytics for real-time control",
+    "Regular review of process capability trends",
+    "Update risk assessment annually",
+    "Maintain comprehensive batch documentation"
+  ]
+}

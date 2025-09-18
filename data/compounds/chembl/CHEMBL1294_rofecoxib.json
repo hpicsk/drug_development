@@ -1,0 +1,126 @@
+{
+  "atc_classifications": [
+    "C01BA01",
+    "C01BA51",
+    "C01BA71"
+  ],
+  "availability_type": 1,
+  "biotherapeutic": null,
+  "black_box_warning": 1,
+  "chebi_par_id": 28593,
+  "chemical_probe": 0,
+  "chirality": 1,
+  "cross_references": [],
+  "dosed_ingredient": false,
+  "first_approval": 1950,
+  "first_in_class": 0,
+  "helm_notation": null,
+  "indication_class": "Cardiac Depressant (anti-arrhythmic)",
+  "inorganic_flag": 0,
+  "max_phase": "4.0",
+  "molecule_chembl_id": "CHEMBL1294",
+  "molecule_hierarchy": {
+    "active_chembl_id": "CHEMBL1294",
+    "molecule_chembl_id": "CHEMBL1294",
+    "parent_chembl_id": "CHEMBL1294"
+  },
+  "molecule_properties": {
+    "alogp": "3.17",
+    "aromatic_rings": 2,
+    "cx_logd": "0.86",
+    "cx_logp": "2.51",
+    "cx_most_apka": "13.89",
+    "cx_most_bpka": "9.05",
+    "full_molformula": "C20H24N2O2",
+    "full_mwt": "324.42",
+    "hba": 4,
+    "hba_lipinski": 4,
+    "hbd": 1,
+    "hbd_lipinski": 1,
+    "heavy_atoms": 24,
+    "molecular_species": "BASE",
+    "mw_freebase": "324.42",
+    "mw_monoisotopic": "324.1838",
+    "np_likeness_score": "0.83",
+    "num_lipinski_ro5_violations": 0,
+    "num_ro5_violations": 0,
+    "psa": "45.59",
+    "qed_weighted": "0.88",
+    "ro3_pass": "N",
+    "rtb": 4
+  },
+  "molecule_structures": {
+    "canonical_smiles": "C=C[C@H]1CN2CC[C@H]1C[C@@H]2[C@@H](O)c1ccnc2ccc(OC)cc12",
+    "molfile": "\n     RDKit          2D\n\n 25 28  0  0  1  0  0  0  0  0999 V2000\n    7.7011    4.2710    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    6.9666    4.6121    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    7.5521    5.0206    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    6.1424    4.2584    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    7.1021    5.6339    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    6.8279    5.3467    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0\n    6.0358    5.0002    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    6.8623    6.2297    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    7.6962    3.4477    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    8.4105    3.0296    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    5.3104    4.5919    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    4.5982    5.0136    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    5.3014    3.7643    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n    4.6088    5.8406    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.8975    6.2622    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.1751    5.8562    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0\n    3.8807    4.6064    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.1725    5.0254    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.4577    4.6218    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.4496    3.7991    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.1625    3.3819    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.8747    3.7879    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.1579    2.5542    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0\n    2.4387    2.1445    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0\n    5.5943    4.1038    0.0000 H   0  0  0  0  0  0  0  0  0  0  0  0\n  4  7  1  0\n  5  8  1  0\n  6  7  1  0\n  6  8  1  0\n  1  9  1  6\n  9 10  2  0\n  7 11  1  0\n 11 12  1  0\n 11 13  1  1\n 12 14  2  0\n 14 15  1  0\n 15 16  2  0\n 16 18  1  0\n 17 12  1  0\n 17 18  1  0\n 18 19  2  0\n  2  1  1  0\n 19 20  1  0\n  1  3  1  0\n 20 21  2  0\n  2  4  1  0\n 21 22  1  0\n 22 17  2  0\n 21 23  1  0\n  3  6  1  0\n 23 24  1  0\n  7 25  1  1\n  2  5  1  6\nM  END\n> <chembl_id>\nCHEMBL1294\n\n> <chembl_pref_name>\nQUINIDINE",
+    "standard_inchi": "InChI=1S/C20H24N2O2/c1-3-13-12-22-9-7-14(13)10-19(22)20(23)16-6-8-21-18-5-4-15(24-2)11-17(16)18/h3-6,8,11,13-14,19-20,23H,1,7,9-10,12H2,2H3/t13-,14-,19+,20-/m0/s1",
+    "standard_inchi_key": "LOUPRKONTZGTKE-LHHVKLHASA-N"
+  },
+  "molecule_synonyms": [
+    {
+      "molecule_synonym": "(8r,9s)-quinidine",
+      "syn_type": "OTHER",
+      "synonyms": "(8R,9S)-QUINIDINE"
+    },
+    {
+      "molecule_synonym": ".beta.-quinidine",
+      "syn_type": "OTHER",
+      "synonyms": ".BETA.-QUINIDINE"
+    },
+    {
+      "molecule_synonym": "Conquinine",
+      "syn_type": "OTHER",
+      "synonyms": "CONQUININE"
+    },
+    {
+      "molecule_synonym": "Kinidin",
+      "syn_type": "OTHER",
+      "synonyms": "KINIDIN"
+    },
+    {
+      "molecule_synonym": "Pitayine",
+      "syn_type": "OTHER",
+      "synonyms": "PITAYINE"
+    },
+    {
+      "molecule_synonym": "Quinidine",
+      "syn_type": "ATC",
+      "synonyms": "QUINIDINE"
+    },
+    {
+      "molecule_synonym": "Quinidine",
+      "syn_type": "BAN",
+      "synonyms": "QUINIDINE"
+    },
+    {
+      "molecule_synonym": "Quinidine",
+      "syn_type": "MERCK_INDEX",
+      "synonyms": "QUINIDINE"
+    },
+    {
+      "molecule_synonym": "Quinidine",
+      "syn_type": "NATIONAL_FORMULARY",
+      "synonyms": "QUINIDINE"
+    },
+    {
+      "molecule_synonym": "Quinidine",
+      "syn_type": "OTHER",
+      "synonyms": "QUINIDINE"
+    }
+  ],
+  "molecule_type": "Small molecule",
+  "natural_product": 1,
+  "oral": true,
+  "orphan": 0,
+  "parenteral": true,
+  "polymer_flag": 0,
+  "pref_name": "QUINIDINE",
+  "prodrug": 0,
+  "structure_type": "MOL",
+  "therapeutic_flag": true,
+  "topical": false,
+  "usan_stem": null,
+  "usan_stem_definition": null,
+  "usan_substem": null,
+  "usan_year": null,
+  "withdrawn_flag": false
+}

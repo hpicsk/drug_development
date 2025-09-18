@@ -1,0 +1,963 @@
+{
+  "audit_author": [
+    {
+      "name": "Kurumbail, R.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Stallings, W.",
+      "pdbx_ordinal": 2
+    }
+  ],
+  "cell": {
+    "angle_alpha": 90.0,
+    "angle_beta": 90.0,
+    "angle_gamma": 90.0,
+    "length_a": 180.34,
+    "length_b": 133.92,
+    "length_c": 121.14,
+    "zpdb": 16
+  },
+  "citation": [
+    {
+      "country": "UK",
+      "id": "primary",
+      "journal_abbrev": "Nature",
+      "journal_id_astm": "NATUAS",
+      "journal_id_csd": "0006",
+      "journal_id_issn": "0028-0836",
+      "journal_volume": "384",
+      "page_first": "644",
+      "page_last": "648",
+      "pdbx_database_id_doi": "10.1038/384644a0",
+      "pdbx_database_id_pub_med": 8967954,
+      "rcsb_authors": [
+        "Kurumbail, R.G.",
+        "Stevens, A.M.",
+        "Gierse, J.K.",
+        "McDonald, J.J.",
+        "Stegeman, R.A.",
+        "Pak, J.Y.",
+        "Gildehaus, D.",
+        "Miyashiro, J.M.",
+        "Penning, T.D.",
+        "Seibert, K.",
+        "Isakson, P.C.",
+        "Stallings, W.C."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Nature",
+      "title": "Structural basis for selective inhibition of cyclooxygenase-2 by anti-inflammatory agents.",
+      "year": 1996
+    },
+    {
+      "country": "UK",
+      "id": "1",
+      "journal_abbrev": "Nature",
+      "journal_id_astm": "NATUAS",
+      "journal_id_csd": "0006",
+      "journal_id_issn": "0028-0836",
+      "journal_volume": "385",
+      "page_first": "555",
+      "rcsb_authors": [
+        "Kurumbail, R.G.",
+        "Stevens, A.M.",
+        "Gierse, J.K.",
+        "Mcdonald, J.J.",
+        "Stegeman, R.A.",
+        "Pak, J.Y.",
+        "Gildehaus, D.",
+        "Miyashiro, J.M.",
+        "Penning, T.D.",
+        "Seibert, K.",
+        "Isakson, P.C.",
+        "Stallings, W.C."
+      ],
+      "rcsb_is_primary": "N",
+      "rcsb_journal_abbrev": "Nature",
+      "title": "Erratum. Structural Basis for Selective Inhibition of Cyclooxygenase-2 by Anti-Inflammatory Agents",
+      "year": 1997
+    }
+  ],
+  "database2": [
+    {
+      "database_code": "1CX2",
+      "database_id": "PDB",
+      "pdbx_doi": "10.2210/pdb1cx2/pdb",
+      "pdbx_database_accession": "pdb_00001cx2"
+    },
+    {
+      "database_code": "D_1000172580",
+      "database_id": "WWPDB"
+    }
+  ],
+  "diffrn": [
+    {
+      "ambient_temp": 113.0,
+      "crystal_id": "1",
+      "id": "1"
+    }
+  ],
+  "diffrn_detector": [
+    {
+      "details": "SUPPER MIRRORS",
+      "detector": "IMAGE PLATE",
+      "diffrn_id": "1",
+      "pdbx_collection_date": "1995-07-15T00:00:00+0000",
+      "type": "MAR scanner 300 mm plate"
+    }
+  ],
+  "diffrn_radiation": [
+    {
+      "diffrn_id": "1",
+      "pdbx_monochromatic_or_laue_ml": "M",
+      "pdbx_scattering_type": "x-ray",
+      "wavelength_id": "1"
+    }
+  ],
+  "diffrn_source": [
+    {
+      "diffrn_id": "1",
+      "pdbx_wavelength": "1.5418",
+      "source": "ROTATING ANODE",
+      "type": "RIGAKU RUH2R"
+    }
+  ],
+  "entry": {
+    "id": "1CX2"
+  },
+  "exptl": [
+    {
+      "crystals_number": 1,
+      "method": "X-RAY DIFFRACTION"
+    }
+  ],
+  "exptl_crystal": [
+    {
+      "density_matthews": 2.54,
+      "density_percent_sol": 52.0,
+      "description": "THE PGHS-1 DIMER WAS USED AS THE SEARCH MODEL.",
+      "id": "1"
+    }
+  ],
+  "exptl_crystal_grow": [
+    {
+      "crystal_id": "1",
+      "p_h": 8.0,
+      "pdbx_details": "20 MM SODIUM PHOSPHATE, 100 MM NACL, 0.6% BETA- OCTYLGLUCOSIDE, 10 MG/ML PROTEIN, 1MM INHIBITOR MIXED WITH A RESERVOIR SOLUTION CONTAINING 20-34% MONOMETHYL PEG 550, 10-240 MGCL2, 50 MM EPPS PH 8.0 IN THE RATIO OF 1:1"
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "chem_comp",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "entity",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_chem_comp_identifier",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "pdbx_entity_nonpoly",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "struct_conn",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "struct_conn_type",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "struct_ref_seq_dif",
+      "data_content_type": "Structure model",
+      "ordinal": 7,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "struct_site",
+      "data_content_type": "Structure model",
+      "ordinal": 8,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "struct_site_gen",
+      "data_content_type": "Structure model",
+      "ordinal": 9,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "chem_comp",
+      "data_content_type": "Structure model",
+      "ordinal": 10,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 11,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "pdbx_initial_refinement_model",
+      "data_content_type": "Structure model",
+      "ordinal": 12,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 13,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 14,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "pdbx_entry_details",
+      "data_content_type": "Structure model",
+      "ordinal": 15,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "pdbx_modification_feature",
+      "data_content_type": "Structure model",
+      "ordinal": 16,
+      "revision_ordinal": 6
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    },
+    {
+      "data_content_type": "Structure model",
+      "description": "Carbohydrate remediation",
+      "ordinal": 2,
+      "provider": "repository",
+      "revision_ordinal": 4,
+      "type": "Remediation"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Non-polymer description",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 5,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 6,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Structure summary",
+      "ordinal": 7,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 8,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Refinement description",
+      "ordinal": 9,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Structure summary",
+      "ordinal": 10,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 11,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Structure summary",
+      "ordinal": 12,
+      "revision_ordinal": 6
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "1997-12-24T00:00:00+0000"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2008-03-03T00:00:00+0000"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2011-07-13T00:00:00+0000"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2020-07-29T00:00:00+0000"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 4,
+      "ordinal": 5,
+      "revision_date": "2023-08-09T00:00:00+0000"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 5,
+      "ordinal": 6,
+      "revision_date": "2024-11-20T00:00:00+0000"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_chem_comp.name",
+      "ordinal": 1,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_chem_comp.type",
+      "ordinal": 2,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_entity.pdbx_description",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_entity_nonpoly.name",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.conn_type_id",
+      "ordinal": 5,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.id",
+      "ordinal": 6,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.pdbx_dist_value",
+      "ordinal": 7,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.pdbx_leaving_atom_flag",
+      "ordinal": 8,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.pdbx_role",
+      "ordinal": 9,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_auth_asym_id",
+      "ordinal": 10,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_auth_comp_id",
+      "ordinal": 11,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_auth_seq_id",
+      "ordinal": 12,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_asym_id",
+      "ordinal": 13,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_atom_id",
+      "ordinal": 14,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_comp_id",
+      "ordinal": 15,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_seq_id",
+      "ordinal": 16,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_auth_asym_id",
+      "ordinal": 17,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_auth_comp_id",
+      "ordinal": 18,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_auth_seq_id",
+      "ordinal": 19,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_label_asym_id",
+      "ordinal": 20,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_label_atom_id",
+      "ordinal": 21,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_label_comp_id",
+      "ordinal": 22,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_label_seq_id",
+      "ordinal": 23,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn_type.id",
+      "ordinal": 24,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_ref_seq_dif.details",
+      "ordinal": 25,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_chem_comp.pdbx_synonyms",
+      "ordinal": 26,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 27,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 28,
+      "revision_ordinal": 5
+    }
+  ],
+  "pdbx_database_status": {
+    "pdb_format_compatible": "Y",
+    "process_site": "BNL",
+    "recvd_initial_deposition_date": "1996-12-17T00:00:00+0000",
+    "status_code": "REL",
+    "status_code_sf": "REL"
+  },
+  "pdbx_initial_refinement_model": [
+    {
+      "accession_code": "1PRH",
+      "details": "PROSTAGLANDIN SYNTHASE-1, PDB ENTRY 1PRH",
+      "id": 1,
+      "source_name": "PDB",
+      "type": "experimental model"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,xtriage,eds,mogul,buster-report,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "Y",
+    "report_creation_date": "2023-07-31T08:19:00+0000"
+  },
+  "pdbx_vrpt_summary_diffraction": [
+    {
+      "dcc_r": 0.23,
+      "eds_r": 0.24,
+      "fo_fc_correlation": 0.845,
+      "padilla_yeates_l2_mean": 0.204,
+      "padilla_yeates_lmean": 0.379,
+      "wilson_baniso": "[10.853,35.332,37.707,0.000,0.000,0.000]",
+      "wilson_bestimate": 28.897,
+      "acentric_outliers": 4,
+      "bulk_solvent_b": 62.12,
+      "bulk_solvent_k": 0.312,
+      "centric_outliers": 0,
+      "data_anisotropy": 0.96,
+      "data_completeness": 61.91,
+      "exp_method": "x-ray",
+      "num_miller_indices": 36571,
+      "number_reflns_rfree": 3652,
+      "percent_rsrzoutliers": 0.09,
+      "percent_free_reflections": 9.98,
+      "trans_ncsdetails": "The analyses of the Patterson function reveals a significant off-origin peak that is 39.14 % of the origin peak, indicating pseudo-translational symmetry.  The chance of finding a peak of this or larger height by random in a structure without pseudo-translational symmetry is equal to 3.3164e-04. The detected translational NCS is most likely also responsible for the elevated intensity ratio.  See the relevant section of the logfile for more details.",
+      "bfactor_type": "FULL",
+      "dccrfree": 0.31,
+      "edsres_high": 3.0,
+      "edsres_low": 20.0,
+      "iover_sigma": "1.66(2.98A)"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_rmsz": 0.88,
+      "bonds_rmsz": 0.71,
+      "clashscore": 42.93,
+      "num_hreduce": 17820,
+      "num_angles_rmsz": 24948,
+      "num_bonds_rmsz": 18400,
+      "percent_ramachandran_outliers": 4.86,
+      "percent_rotamer_outliers": 15.11
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "1996-12-17T00:00:00+0000",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "1997-12-24T00:00:00+0000",
+    "major_revision": 1,
+    "minor_revision": 5,
+    "revision_date": "2024-11-20T00:00:00+0000",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1",
+      "2"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "entry_id": "1CX2",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "2",
+      "3",
+      "4"
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "pubmed_id": 8967954,
+    "rcsb_id": "1CX2"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 2,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 4,
+    "deposited_atom_count": 18336,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 4040,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 2208,
+    "deposited_nonpolymer_entity_instance_count": 20,
+    "deposited_polymer_entity_instance_count": 4,
+    "deposited_polymer_monomer_count": 2348,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 140,
+    "diffrn_radiation_wavelength_maximum": 1.5418,
+    "diffrn_radiation_wavelength_minimum": 1.5418,
+    "disulfide_bond_count": 20,
+    "entity_count": 4,
+    "experimental_method": "X-ray",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 12,
+    "inter_mol_metalic_bond_count": 4,
+    "molecular_weight": 276.18,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_bound_components": [
+      "HEM",
+      "NAG"
+    ],
+    "nonpolymer_entity_count": 3,
+    "nonpolymer_molecular_weight_maximum": 0.62,
+    "nonpolymer_molecular_weight_minimum": 0.22,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_dna": 0,
+    "polymer_entity_count_rna": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 67.32,
+    "polymer_molecular_weight_minimum": 67.32,
+    "polymer_monomer_count_maximum": 587,
+    "polymer_monomer_count_minimum": 587,
+    "resolution_combined": [
+      3.0
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "DENZO",
+      "MERLOT",
+      "SCALEPACK",
+      "X-PLOR"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10,
+    "diffrn_resolution_high": {
+      "provenance_source": "Depositor assigned",
+      "value": 3.0
+    }
+  },
+  "rcsb_primary_citation": {
+    "country": "UK",
+    "id": "primary",
+    "journal_abbrev": "Nature",
+    "journal_id_astm": "NATUAS",
+    "journal_id_csd": "0006",
+    "journal_id_issn": "0028-0836",
+    "journal_volume": "384",
+    "page_first": "644",
+    "page_last": "648",
+    "pdbx_database_id_doi": "10.1038/384644a0",
+    "pdbx_database_id_pub_med": 8967954,
+    "rcsb_orcididentifiers": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Kurumbail, R.G.",
+      "Stevens, A.M.",
+      "Gierse, J.K.",
+      "McDonald, J.J.",
+      "Stegeman, R.A.",
+      "Pak, J.Y.",
+      "Gildehaus, D.",
+      "Miyashiro, J.M.",
+      "Penning, T.D.",
+      "Seibert, K.",
+      "Isakson, P.C.",
+      "Stallings, W.C."
+    ],
+    "rcsb_journal_abbrev": "Nature",
+    "title": "Structural basis for selective inhibition of cyclooxygenase-2 by anti-inflammatory agents.",
+    "year": 1996
+  },
+  "refine": [
+    {
+      "ls_rfactor_rfree": 0.218,
+      "ls_rfactor_rwork": 0.216,
+      "ls_rfactor_obs": 0.216,
+      "ls_dres_high": 3.0,
+      "ls_dres_low": 8.0,
+      "ls_number_reflns_rfree": 2987,
+      "ls_number_reflns_obs": 30300,
+      "ls_percent_reflns_rfree": 10.0,
+      "ls_percent_reflns_obs": 54.0,
+      "pdbx_rfree_selection_details": "RANDOM",
+      "pdbx_data_cutoff_high_abs_f": 100000.0,
+      "pdbx_data_cutoff_low_abs_f": 0.1,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ls_sigma_f": 2.0,
+      "pdbx_method_to_determine_struct": "MOLECULAR REPLACEMENT",
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "pdbx_starting_model": "PROSTAGLANDIN SYNTHASE-1, PDB ENTRY 1PRH",
+      "biso_mean": 7.4
+    }
+  ],
+  "refine_hist": [
+    {
+      "cycle_id": "LAST",
+      "d_res_high": 3.0,
+      "d_res_low": 8.0,
+      "number_atoms_solvent": 0,
+      "number_atoms_total": 18336,
+      "pdbx_number_atoms_ligand": 444,
+      "pdbx_number_atoms_nucleic_acid": 0,
+      "pdbx_number_atoms_protein": 17892,
+      "pdbx_refine_id": "X-RAY DIFFRACTION"
+    }
+  ],
+  "refine_ls_restr": [
+    {
+      "dev_ideal": 0.015,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_bond_d"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_bond_d_na"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_bond_d_prot"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_angle_d"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_angle_d_na"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_angle_d_prot"
+    },
+    {
+      "dev_ideal": 1.94,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_angle_deg"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_angle_deg_na"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_angle_deg_prot"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_dihedral_angle_d"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_dihedral_angle_d_na"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_dihedral_angle_d_prot"
+    },
+    {
+      "dev_ideal": 1.78,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_improper_angle_d"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_improper_angle_d_na"
+    },
+    {
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_improper_angle_d_prot"
+    },
+    {
+      "dev_ideal": 1.5,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_mcbond_it"
+    },
+    {
+      "dev_ideal": 2.0,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_mcangle_it"
+    },
+    {
+      "dev_ideal": 2.0,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_scbond_it"
+    },
+    {
+      "dev_ideal": 2.5,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "x_scangle_it"
+    }
+  ],
+  "reflns": [
+    {
+      "d_resolution_high": 3.0,
+      "d_resolution_low": 40.0,
+      "number_obs": 36954,
+      "observed_criterion_sigma_i": -0.5,
+      "pdbx_rmerge_iobs": 0.123,
+      "pdbx_rsym_value": 0.123,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_net_iover_sigma_i": 5.1,
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 2.34,
+      "percent_possible_obs": 62.4
+    }
+  ],
+  "reflns_shell": [
+    {
+      "rmerge_iobs": 0.307,
+      "d_res_high": 3.0,
+      "d_res_low": 3.11,
+      "mean_iover_sig_iobs": 1.54,
+      "pdbx_rsym_value": 0.307,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 1.5,
+      "percent_possible_all": 36.1
+    }
+  ],
+  "software": [
+    {
+      "classification": "data reduction",
+      "name": "DENZO",
+      "pdbx_ordinal": 1
+    },
+    {
+      "classification": "data scaling",
+      "name": "SCALEPACK",
+      "pdbx_ordinal": 2
+    },
+    {
+      "classification": "phasing",
+      "name": "MERLOT",
+      "pdbx_ordinal": 3
+    },
+    {
+      "classification": "refinement",
+      "name": "X-PLOR",
+      "pdbx_ordinal": 4,
+      "version": "3.1"
+    }
+  ],
+  "struct": {
+    "title": "CYCLOOXYGENASE-2 (PROSTAGLANDIN SYNTHASE-2) COMPLEXED WITH A SELECTIVE INHIBITOR, SC-558"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "OXIDOREDUCTASE",
+    "text": "PEROXIDASE, DIOXYGENASE, CYCLOOXYGENASE, NONSTEROIDAL ANTIINFLAMMATORY DRUGS, INFLAMMATION, ARTHRITIS, PROSTAGLANDIN, PROSTAGLANDIN SYNTHASE, OXIDOREDUCTASE"
+  },
+  "symmetry": {
+    "int_tables_number": 18,
+    "space_group_name_hm": "P 21 21 2"
+  },
+  "rcsb_id": "1CX2",
+  "rcsb_binding_affinity": [
+    {
+      "comp_id": "S58",
+      "type": "IC50",
+      "value": 9.300000190734863,
+      "unit": "nM",
+      "reference_sequence_identity": 87,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1CX2"
+    },
+    {
+      "comp_id": "S58",
+      "type": "IC50",
+      "value": 50.0,
+      "unit": "nM",
+      "reference_sequence_identity": 87,
+      "provenance_code": "BindingDB",
+      "link": "https://www.bindingdb.org/rwd/jsp/dbsearch/PrimarySearch_pdbids.jsp?pdbids_submit=Search&pdbids=1CX2"
+    }
+  ]
+}

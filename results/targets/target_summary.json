@@ -1,0 +1,19 @@
+{
+  "target_gene": "PTGS2",
+  "target_protein": "Cyclooxygenase-2 (COX-2)",
+  "rationale": [
+    "Highly upregulated in inflammation (>4-fold)",
+    "Key enzyme in prostaglandin synthesis",
+    "Inducible isoform vs constitutive COX-1",
+    "Well-validated therapeutic target",
+    "Extensive bioactivity data available"
+  ],
+  "validation_evidence": {
+    "genomic": "Differential expression analysis",
+    "functional": "Pathway analysis",
+    "pharmacological": "ChEMBL bioactivity data",
+    "clinical": "Known NSAID target"
+  },
+  "selectivity_hypothesis": "COX-2 selective inhibition should reduce inflammation while sparing COX-1 dependent gastric protection",
+  "next_steps": "Structure-based drug design and virtual screening"
+}

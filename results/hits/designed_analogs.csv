@@ -1,0 +1,4 @@
+name,smiles,design_rationale,predicted_selectivity,molecular_weight,logp,hbd,hba,tpsa,predicted_cox2_ic50,predicted_docking_score
+Para-methylsulfonyl aspirin,CC(=O)Oc1ccc(cc1C(=O)O)S(=O)(=O)C,Methylsulfonyl group occupies COX-2 selectivity pocket,15.0,258.251,0.7136,1,5,97.74000000000001,41.77418689283306,-7.748101886365613
+Para-trifluoromethyl aspirin,CC(=O)Oc1ccc(cc1C(=O)O)C(F)(F)F,Trifluoromethyl group provides steric clash with COX-1,8.5,248.15599999999995,2.3289,1,3,63.60000000000001,73.85369254709096,-8.957970782081532
+Para-phenyl aspirin,CC(=O)Oc1ccc(cc1C(=O)O)c2ccccc2,Bulky phenyl group enhances COX-2 binding,12.2,256.257,2.977100000000001,1,3,63.60000000000001,58.4577395401287,-8.796447292276966

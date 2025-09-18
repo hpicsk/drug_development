@@ -1,0 +1,19 @@
+{
+  "aspirin": {
+    "brand_names": [
+      "Bayer Aspirin",
+      "Ecotrin"
+    ],
+    "indication": "Pain, fever, inflammation, cardiovascular prophylaxis",
+    "warnings": "GI bleeding risk, Reye's syndrome in children",
+    "approval_date": "1950-01-01"
+  },
+  "celecoxib": {
+    "brand_names": [
+      "Celebrex"
+    ],
+    "indication": "Osteoarthritis, rheumatoid arthritis",
+    "warnings": "Cardiovascular risk, GI risk",
+    "approval_date": "1998-12-31"
+  }
+}

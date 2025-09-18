@@ -1,0 +1,29 @@
+{
+  "screening_statistics": {
+    "compounds_screened": 1083,
+    "hits_identified": 183,
+    "hit_rate_percent": 18.3,
+    "drug_like_hits": 183
+  },
+  "hit_criteria": {
+    "docking_score_threshold": -7.0,
+    "cox2_ic50_threshold": 1000,
+    "lipinski_violations": "\u22641"
+  },
+  "top_scaffolds": {
+    "Other": 183
+  },
+  "designed_analogs": 3,
+  "best_hit": {
+    "compound_id": "VS_000120",
+    "docking_score": -11.017253820454833,
+    "cox2_ic50": 66.8716822696123,
+    "selectivity": 5.307681836535041
+  },
+  "recommendations": [
+    "Synthesize top 10 virtual hits for experimental validation",
+    "Prioritize para-substituted aspirin analogs for COX-2 selectivity",
+    "Include metabolic stability assessment in next round",
+    "Prepare compounds for biochemical and cellular assays"
+  ]
+}

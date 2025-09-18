@@ -1,0 +1,11 @@
+compound_id,smiles,source,compound_name
+REF_ASPIRIN,CC(=O)Oc1ccccc1C(=O)O,reference,aspirin
+REF_IBUPROFEN,CC(C)Cc1ccc(C(C)C(=O)O)cc1,reference,ibuprofen
+REF_NAPROXEN,COc1ccc2cc(C(C)C(=O)O)ccc2c1,reference,naproxen
+REF_CELECOXIB,Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1,reference,celecoxib
+REF_DICLOFENAC,O=C(O)Cc1ccccc1Nc1c(Cl)cccc1Cl,reference,diclofenac
+REF_INDOMETHACIN,COc1ccc2c(c1)c(CC(=O)O)c(C)n2C(=O)c1ccc(Cl)cc1,reference,indomethacin
+VAR_0000,CC(=O)Oc1ccc(C)cc1C(=O)O,generated,aspirin_analog_0
+VAR_0001,CC(=O)Oc1ccc(F)cc1C(=O)O,generated,aspirin_analog_1
+VAR_0002,CC(=O)Oc1ccc(Cl)cc1C(=O)O,generated,aspirin_analog_2
+VAR_0003,CC(=O)Oc1ccc(OC)cc1C(=O)O,generated,aspirin_analog_3
